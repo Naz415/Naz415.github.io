@@ -3,7 +3,7 @@ layout: page
 title: Cisco IOS cheat sheet
 permalink: /cheatsheet/
 ---
-The commands every IT533 Packet Tracer lab in Module 11 uses, in the order you type them. Prompts show which mode you need to be in.
+The Cisco IOS commands the IT533 Module 13 Packet Tracer labs use, in the order you type them. Prompts show which mode you need to be in.
 
 ## The mode ladder
 
